@@ -1,6 +1,10 @@
 # Physical AI For Optimal Feeding Control
 
 <p align="center">
+  <strong> Accepted for poster presentation at <a href="https://iceic.org/">IEEE ICEIC 2027</a></strong>
+</p>
+
+<p align="center">
   <img src=".github/Assets/logo.jpg" alt="Project logo: Physical AI feeding control loop" width="220"/>
 </p>
 
